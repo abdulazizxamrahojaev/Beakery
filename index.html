@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Пудра — кондитерская и праздники</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#FFF7F6; --surface:#FBE3E6; --ink:#3B1A2B; --muted:#7A5B68; --berry:#8E2A55; --pist:#CFE2B8; --line:#EBC9D0; --onberry:#FFF7F6;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#241520; --surface:#35202F; --ink:#FBE9ED; --muted:#C9A8B4; --berry:#F2A7B8; --pist:#7E9A66; --line:#4D3043; --onberry:#2B1420; color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#241520; --surface:#35202F; --ink:#FBE9ED; --muted:#C9A8B4; --berry:#F2A7B8; --pist:#7E9A66; --line:#4D3043; --onberry:#2B1420; color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-family:"DM Serif Display",Georgia,serif;font-size:28px;text-decoration:none;color:var(--berry)}
+nav a{margin-left:20px;text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--berry)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:36px 0 72px}
+.hero h1{font-size:clamp(40px,7vw,76px);color:var(--ink)}
+.hero p{max-width:30em;color:var(--muted);font-size:19px;margin:22px 0 28px}
+.btn{display:inline-block;background:var(--berry);color:var(--onberry);padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;color:var(--berry);border:2px solid var(--berry);margin-left:10px}
+/* cake */
+.cake{position:relative;height:340px;max-width:340px;margin:0 auto;width:100%}
+.cake div{position:absolute;left:50%;transform:translateX(-50%);border-radius:18px 18px 10px 10px}
+.t1{bottom:20px;width:300px;height:96px;background:repeating-linear-gradient(90deg,var(--berry) 0 26px,#B24A74 26px 52px)}
+.t2{bottom:116px;width:220px;height:80px;background:var(--surface);border:3px solid var(--berry)}
+.t3{bottom:196px;width:140px;height:64px;background:var(--pist)}
+.cherry{bottom:256px;width:34px;height:34px;border-radius:50%!important;background:var(--berry)}
+.plate{bottom:0;width:340px;height:20px;background:var(--line);border-radius:50%!important}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(30px,5vw,46px);margin-bottom:12px}
+.lead{color:var(--muted);max-width:36em;margin:0 0 34px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.row b{font-weight:700}.row small{display:block;color:var(--muted);font-size:14px}
+.row span{font-weight:700;color:var(--berry);white-space:nowrap}
+.light{background:var(--surface);border-radius:28px;padding:44px 30px;border:0;margin:0 0 0}
+.pk{display:grid;gap:18px}
+.pack{display:grid;grid-template-columns:1.1fr 2fr auto;gap:18px;align-items:center;padding:18px 22px;background:var(--bg);border-left:6px solid var(--berry);border-radius:6px 18px 18px 6px}
+.pack h3{font-size:25px}.pack p{margin:0;color:var(--muted);font-size:15px}.pack em{font-style:normal;font-weight:700;color:var(--berry)}
+.pack:nth-child(2){border-left-color:var(--pist)}.pack:nth-child(3){border-left-width:12px}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+ol.steps li{counter-increment:s;padding-top:14px;border-top:3px solid var(--berry)}
+ol.steps li::before{content:counter(s);font-family:"DM Serif Display",Georgia,serif;font-size:34px;color:var(--berry);display:block}
+ol.steps b{display:block}ol.steps span{color:var(--muted);font-size:15px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.contact p{margin:6px 0}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding-bottom:48px}.cake{height:300px;transform:scale(.9)}
+  .menu,.contact,ol.steps{grid-template-columns:1fr}
+  .pack{grid-template-columns:1fr;gap:6px}
+  nav a:not(:last-child){display:none}
+  .btn.alt{margin:10px 0 0}
+  .light{padding:32px 18px;border-radius:20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top">Пудра</a>
+  <nav><a href="#menu">Меню</a><a href="#holidays">Праздники</a><a href="#order">Заказ</a><a href="#contacts">Контакты</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Десерты, которые красиво выглядят и вкусно пахнут</h1>
+    <p>Кондитерская с кофе и собственной выпечкой. А ещё зал, где можно отметить день рождения, девичник или семейный праздник без хлопот.</p>
+    <a class="btn" href="#order">Заказать торт</a><a class="btn alt" href="#holidays">Узнать про праздники</a>
+  </div>
+  <div class="cake" role="img" aria-label="Многоярусный торт с вишней"><div class="plate"></div><div class="t1"></div><div class="t2"></div><div class="t3"></div><div class="cherry"></div></div>
+</div>
+
+<section id="menu">
+  <h2>Витрина</h2>
+  <p class="lead">Свежая выпечка каждый день, сливочное масло и настоящий шоколад. Есть десерты без сахара и без глютена.</p>
+  <div class="menu">
+    <div class="row"><div><b>Чизкейк</b><small>классический или сезонный</small></div><span>5 у. е.</span></div>
+    <div class="row"><div><b>Эклер</b><small>ваниль, фисташка, солёная карамель</small></div><span>3 у. е.</span></div>
+    <div class="row"><div><b>Макаронс</b><small>набор из 6 штук</small></div><span>12 у. е.</span></div>
+    <div class="row"><div><b>Тарталетка</b><small>ягоды и крем</small></div><span>4 у. е.</span></div>
+    <div class="row"><div><b>Медовик</b><small>порция</small></div><span>4 у. е.</span></div>
+    <div class="row"><div><b>Круассан</b><small>сливочный или с миндалём</small></div><span>3 у. е.</span></div>
+    <div class="row"><div><b>Десерт без сахара</b><small>меняется каждую неделю</small></div><span>5 у. е.</span></div>
+    <div class="row"><div><b>Кофе и чай</b><small>авторские чаи, детские напитки</small></div><span>от 2 у. е.</span></div>
+  </div>
+</section>
+
+<section id="holidays" class="light">
+  <h2>Праздники в «Пудре»</h2>
+  <p class="lead">Снимите зону на 2–3 часа, до 20 гостей. Торт, угощения и украшение зала входят в пакет.</p>
+  <div class="pk">
+    <div class="pack"><h3>Детский день рождения</h3><p>Торт, сладкий стол, мастер-класс по декору капкейков.</p><em>от 300 у. е.</em></div>
+    <div class="pack"><h3>Девичник и baby shower</h3><p>Оформление в вашем стиле, десерты, чай и игристое.</p><em>от 350 у. е.</em></div>
+    <div class="pack"><h3>Семейное торжество</h3><p>Камерный вечер: зона, сервировка, торт на заказ.</p><em>от 400 у. е.</em></div>
+  </div>
+  <p class="lead" style="margin:22px 0 0">Ведущего, фотографа и аниматора можно добавить за отдельную плату. Бронь подтверждается предоплатой 30–50%.</p>
+</section>
+
+<section id="order">
+  <h2>Как заказать торт</h2>
+  <p class="lead">Лучше написать нам за 3 дня и больше: так мы успеем продумать вкус и дизайн.</p>
+  <ol class="steps">
+    <li><b>Расскажите о празднике</b><span>Дата, число гостей, пожелания.</span></li>
+    <li><b>Выберите вкус и дизайн</b><span>Подскажем и покажем примеры.</span></li>
+    <li><b>Внесите предоплату</b><span>Так мы закрепим вашу дату.</span></li>
+    <li><b>Заберите или закажите доставку</b><span>Торт будет свежим в день праздника.</span></li>
+  </ol>
+</section>
+
+<section id="contacts">
+  <h2>Приходите в гости</h2>
+  <div class="contact">
+    <div><p><b>Адрес</b><br>Ваш город, улица, дом</p><p><b>Часы работы</b><br>Ежедневно, 9:00–21:00</p></div>
+    <div><p><b>Телефон и мессенджеры</b><br>+0 000 000-00-00</p><p><b>Соцсети</b><br>@pudra.sweets</p></div>
+  </div>
+</section>
+</main>
+<footer>© Пудра. Кондитерская и праздники.</footer>
+</div>
+</body>
+</html>
