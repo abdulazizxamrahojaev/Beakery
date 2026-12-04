@@ -57,7 +57,15 @@ ol.steps b{display:block}ol.steps span{color:var(--muted);font-size:15px}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .contact p{margin:6px 0}
 footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal figure{margin:0}.gal svg{width:100%;height:auto;display:block;background:var(--surface);border-radius:20px}
+.gal figcaption{margin-top:8px;font-weight:500;font-size:15px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.rev blockquote{margin:0;padding-top:16px;border-top:3px solid var(--berry)}
+.rev blockquote:nth-child(2){border-top-color:var(--pist)}
+.rev p{margin:0 0 12px;font-size:18px}.rev cite{font-style:normal;color:var(--muted);font-size:14px}
 @media (max-width:760px){
+  .gal{grid-template-columns:1fr 1fr}.rev{grid-template-columns:1fr}
   .hero{grid-template-columns:1fr;padding-bottom:48px}.cake{height:300px;transform:scale(.9)}
   .menu,.contact,ol.steps{grid-template-columns:1fr}
   .pack{grid-template-columns:1fr;gap:6px}
@@ -100,6 +108,17 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
   </div>
 </section>
 
+<section id="gallery">
+  <h2>Наши десерты</h2>
+  <p class="lead">Каждый день мы печём свежее. Вот что чаще всего выбирают гости.</p>
+  <div class="gal">
+    <figure><svg viewBox="0 0 200 150" role="img" aria-label="Кусок ягодного чизкейка"><ellipse cx="100" cy="128" rx="72" ry="9" fill="#EBC9D0"/><rect x="45" y="108" width="110" height="14" rx="4" fill="#C98F5B"/><rect x="45" y="78" width="110" height="32" fill="#F6E3B4"/><path d="M45 78q55-26 110 0v8H45z" fill="#B24A74"/><circle cx="80" cy="68" r="7" fill="#8E2A55"/><circle cx="100" cy="64" r="7" fill="#8E2A55"/><circle cx="120" cy="68" r="7" fill="#8E2A55"/></svg><figcaption>Ягодный чизкейк</figcaption></figure>
+    <figure><svg viewBox="0 0 200 150" role="img" aria-label="Эклер с глазурью"><ellipse cx="100" cy="128" rx="72" ry="9" fill="#EBC9D0"/><rect x="30" y="72" width="140" height="48" rx="24" fill="#D9A15F"/><path d="M34 86q66-28 132 0q4 14-4 14q-62-10-124 0q-8 0-4-14z" fill="#8E2A55"/><circle cx="70" cy="76" r="4" fill="#CFE2B8"/><circle cx="100" cy="72" r="4" fill="#CFE2B8"/><circle cx="130" cy="76" r="4" fill="#CFE2B8"/></svg><figcaption>Эклер с фисташкой</figcaption></figure>
+    <figure><svg viewBox="0 0 200 150" role="img" aria-label="Три макаронс"><ellipse cx="100" cy="128" rx="72" ry="9" fill="#EBC9D0"/><g><ellipse cx="52" cy="98" rx="24" ry="11" fill="#F6A9BC"/><rect x="32" y="98" width="40" height="6" fill="#FFF3EC"/><ellipse cx="52" cy="106" rx="24" ry="11" fill="#F6A9BC"/></g><g><ellipse cx="100" cy="88" rx="24" ry="11" fill="#CFE2B8"/><rect x="80" y="88" width="40" height="6" fill="#FFF3EC"/><ellipse cx="100" cy="96" rx="24" ry="11" fill="#CFE2B8"/></g><g><ellipse cx="148" cy="98" rx="24" ry="11" fill="#C9B6E8"/><rect x="128" y="98" width="40" height="6" fill="#FFF3EC"/><ellipse cx="148" cy="106" rx="24" ry="11" fill="#C9B6E8"/></g></svg><figcaption>Макаронс</figcaption></figure>
+    <figure><svg viewBox="0 0 200 150" role="img" aria-label="Капкейк с вишней"><ellipse cx="100" cy="132" rx="60" ry="8" fill="#EBC9D0"/><path d="M62 92h76l-9 38H71z" fill="#CFE2B8"/><circle cx="100" cy="82" r="30" fill="#F6C3CF"/><circle cx="100" cy="56" r="20" fill="#F6C3CF"/><circle cx="100" cy="38" r="8" fill="#8E2A55"/></svg><figcaption>Капкейк с вишней</figcaption></figure>
+  </div>
+</section>
+
 <section id="holidays" class="light">
   <h2>Праздники в «Пудре»</h2>
   <p class="lead">Снимите зону на 2–3 часа, до 20 гостей. Торт, угощения и украшение зала входят в пакет.</p>
@@ -109,6 +128,16 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="pack"><h3>Семейное торжество</h3><p>Камерный вечер: зона, сервировка, торт на заказ.</p><em>от 400 у. е.</em></div>
   </div>
   <p class="lead" style="margin:22px 0 0">Ведущего, фотографа и аниматора можно добавить за отдельную плату. Бронь подтверждается предоплатой 30–50%.</p>
+</section>
+
+<section id="reviews">
+  <h2>Отзывы гостей</h2>
+  <p class="lead">Это примерные тексты. Замените их на настоящие отзывы ваших гостей.</p>
+  <div class="rev">
+    <blockquote><p>Заказала торт на день рождения дочки. Все гости спрашивали, где мы его купили, а детям очень понравился зал.</p><cite>Анна, мама именинницы</cite></blockquote>
+    <blockquote><p>Устроили девичник: красиво украсили стол, всё свежее и очень вкусное. Фото получились чудесные.</p><cite>Мария, невеста</cite></blockquote>
+    <blockquote><p>Захожу сюда за кофе и эклером после работы. Тихо, уютно, всегда улыбаются.</p><cite>Игорь, постоянный гость</cite></blockquote>
+  </div>
 </section>
 
 <section id="order">
